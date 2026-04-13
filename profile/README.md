@@ -1,8 +1,8 @@
-<p align="center">
+<!-- <p align="center">
   <a href="https://candleandpage.com">
     <img src="https://github.com/Candle-and-Page/.github/raw/main/profile/banner.png" alt="Candle and Page" width="600" />
   </a>
-</p>
+</p> -->
 
 <h1 align="center">🕯️ Candle and Page</h1>
 
